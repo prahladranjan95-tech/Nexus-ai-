@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nexus AI</string>
+    <string name="accessibility_service_label">Nexus AI Screen Context Companion</string>
+    <string name="accessibility_service_description">Opt-in AI screen assistant. Only reads visible non-sensitive text and buttons when explicitly enabled inside Nexus AI. Passwords, OTPs, banking, and private messages are automatically blocked.</string>
+</resources>

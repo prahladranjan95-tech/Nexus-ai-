@@ -1,0 +1,6 @@
+{
+  "name": "Nexus AI",
+  "description": "Futuristic AI Super App with personal AI assistant, voice control, Kali Linux remote terminal, Coding Studio, Education AI, Kisan AI, FormSaathi AI, English Learning AI, GaonConnect, and Creator AI Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
